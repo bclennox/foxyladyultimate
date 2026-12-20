@@ -1,7 +1,7 @@
 source 'https://rubygems.org'
 
 ruby '~> 4.0'
-gem 'rails', '~> 8.0'
+gem 'rails', '~> 8.1.4'
 
 gem 'bootsnap', require: false
 gem 'dartsass-rails'
